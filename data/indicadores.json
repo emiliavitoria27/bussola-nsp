@@ -1,7 +1,7 @@
 {
  "selic": {
   "valor": 13.75,
-  "data": "16/11/2026",
+  "data": "01/12/2026",
   "fonte": "Banco Central, série 432 (meta Selic)"
  },
  "ipca12m": {
@@ -35,5 +35,5 @@
   "data": "jun/2026",
   "fonte": "Inside Airbnb, painel de São Paulo (média da cidade)"
  },
- "atualizado_em": "2026-11-16T10:28:24.439Z"
+ "atualizado_em": "2026-12-01T11:07:37.544Z"
 }
